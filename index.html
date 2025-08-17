@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="Css/style.css">
+<title>Registration & Login</title>
+</head>
+<body>
+    <main id="container" role="main" aria-live="polite" aria-atomic="true">
+        <!-- Registration form -->
+        <section id="register-section" aria-label="User Registration">
+            <h2>Register</h2>
+            <div id="register-message" role="alert" aria-live="assertive"></div>
+            <form id="register-form" novalidate>
+                <label for="reg-name">Name</label>
+                <input type="text" id="reg-name" name="name" required autocomplete="name" placeholder="Full name" aria-required="true" />
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" name="email" required autocomplete="email" placeholder="example@mail.com" aria-required="true" />
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" name="password" required minlength="6" autocomplete="new-password" placeholder="At least 6 characters" aria-required="true" />
+                <button type="submit">Register</button>
+            </form>
+            <p class="toggle-link" id="to-login" tabindex="0" role="button" aria-label="Go to login page">Already have an account? Log in</p>
+        </section>
+        <!-- Login form -->
+        <section id="login-section" aria-label="User Login" hidden>
+            <h2>Login</h2>
+            <div id="login-message" role="alert" aria-live="assertive"></div>
+            <form id="login-form" novalidate>
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" name="email" required autocomplete="email" placeholder="example@mail.com" aria-required="true" />
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" required autocomplete="current-password" placeholder="Password" aria-required="true" />
+                <button type="submit">Login</button>
+            </form>
+            <p class="toggle-link" id="to-register" tabindex="0" role="button" aria-label="Go to registration page">Don't have an account? Register</p>
+        </section>
+        <!-- Welcome message after successful login -->
+        <section id="welcome-section" aria-label="Welcome message" hidden>
+            <h2>Welcome</h2>
+            <p id="welcome-message" tabindex="0"></p>
+            <button id="logout-btn" aria-label="Logout">Logout</button>
+        </section>
+    </main>
+    <script src="Js/script.js"></script>
+</body>
+</html>
+
